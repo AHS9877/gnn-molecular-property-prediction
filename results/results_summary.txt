@@ -1,0 +1,4 @@
+GCN (graph structure)         -> Test MSE: 0.1382, R2: 0.8856
+Bag-of-atoms + RandomForest    -> Test MSE: 0.2245, R2: 0.8142
+
+GCN improvement over baseline: 38.5% lower MSE
