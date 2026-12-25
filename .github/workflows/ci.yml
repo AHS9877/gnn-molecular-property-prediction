@@ -21,6 +21,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Smoke-test real ESOL pipeline
+        run: python src/train_esol.py --quick --results-dir /tmp/esol-smoke-results
+
       - name: Generate synthetic molecular graphs
         run: python src/generate_molecules.py
 
